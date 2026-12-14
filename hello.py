@@ -3,7 +3,7 @@ import sys
 
 
 def main() -> None:
-    print("Hello, this is my first repo.")
+    print("Hello, YG! This is my first repo.")
     print(f"Python  : {sys.version.split()[0]}")
     print(f"Platform: {platform.system()} {platform.release()}")
     print("Repo    : yg1990dev/my-first-repo")
