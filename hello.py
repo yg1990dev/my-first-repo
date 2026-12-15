@@ -8,6 +8,6 @@ def main() -> None:
     print(f"Platform: {platform.system()} {platform.release()}")
     print("Repo    : yg1990dev/my-first-repo")
     print("Line    : 这是我自己加的")
-
+    print("Author  : YG")
 if __name__ == "__main__":
     main()
