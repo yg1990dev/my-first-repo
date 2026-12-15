@@ -20,3 +20,7 @@
 ```bash
 python hello.py
 ```
+
+## 关于我
+
+YG，正在用这个仓库练习 Git 和 Python。
