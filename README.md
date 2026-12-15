@@ -23,4 +23,4 @@ python hello.py
 
 ## 关于我
 
-YG，正在用这个仓库练习 Git 和 Python，目标是接单赚钱。
+YG，正在用这个仓库练习 Git 和 Python，每天都在进步，目标是接单赚钱。
