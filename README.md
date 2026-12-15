@@ -13,7 +13,7 @@
 - [x] 用 git 提交这次改动
 - [x] 上传到 GitHub
 - [x] 在 GitHub 网页上看到改动
-
+- [x] 独立完成一次 commit + push（1750646）
 > 2026-12-14：Git、VS Code、Python 3.13 环境就绪，第一次 push 完成，2FA 已开启。
 ## 怎么运行
 
