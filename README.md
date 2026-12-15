@@ -15,3 +15,8 @@
 - [x] 在 GitHub 网页上看到改动
 
 > 2026-12-14：Git、VS Code、Python 3.13 环境就绪，第一次 push 完成，2FA 已开启。
+## 怎么运行
+
+```bash
+python hello.py
+```
